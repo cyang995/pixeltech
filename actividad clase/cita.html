@@ -20,19 +20,45 @@
   </header>
   <h1>Demanar Cita</h1>
   <form action="https://https.org/get">
-    <label for="nom">nom i llinatges</label>
-    <input type="text" name="nom" id="nom">
+    <fieldset>
+      <legend>Les teves dades</legend>
+      <label for="nom">nom i llinatges</label>
+      <input type="text" id="nom" name="nom" required>
 
-    <label for="correu">Correu electronica</label>
-    <input type="email" id="correu" name="correu">
-    <label for="tel"></label>
+      <label for="correu">Correu electronica</label>
+      <input type="email" id="correu" name="correu">
+      <label for="telefon">Telèfon</label>
+      <input type="tel" id="telefon" name="telefon" placeholder="971000000">
+      <label for="data">Dia</label>
+      <input type="date" min="2027-01-07">
+      <label for="hora">Hora</label>
+      <input type="time" id="hora" name="hora">
+      <label for="persones">Persones</label>
+      <input type="number" id="persones" name="persones" value="1">
+      <label for="servei">Serveis de la gestoria</label>
+      <select id="servei" name="servei">
+        <option value="renda">Delaclacion de la renda</option>
+        <option value="autonom">Alta d'autonom</option>
+        <option value="nomines">Nomines</option>
+      </select>
+      <p>Cita por telefono o oficina</p>
+      <input type="radio" id="presencial" name="modalitat" value="presencial" checked>
+      <label for="presencial">per oficina</label>
+      <input type="radio" id="telefonica" name="modalitat" value="telefonica">
+      <label for="telefonica">Per telefon</label>
 
+      <label for="comentaris">comentaris</label>
+      <textarea maxlength="300"></textarea>
+    
+    </fieldset>
     <p><button type="submit">Enviar</button></p>
+
   </form>
+
 </body>
 <footer>
-        <p>Gestoria</p>
-    </footer>
+  <p>Gestoria</p>
+</footer>
 
 
 </html>
